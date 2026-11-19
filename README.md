@@ -1,3 +1,7 @@
+> 📦 本 Skill 已收录进合集 **[perspective-skills](https://github.com/lululu811/perspective-skills)** —— 10 个人物视角，一行安装：`npx github:lululu811/perspective-skills --all`
+>
+> 本仓库是该 Skill 的源仓库，合集内的副本由 `scripts/sync.sh` 同步。
+
 # albrooks-perspective
 
 > 把 Al Brooks 的价格行为交易思维蒸馏成一个可复用的 AI Skill —— 让 AI 以「逐根 K 线分析」的方式陪你看图、审视交易决策、解读价格行为。
